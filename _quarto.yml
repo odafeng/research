@@ -5,6 +5,9 @@ project:
     - CNAME
     - BingSiteAuth.xml
 
+shortcodes:
+  - pubcount.lua
+
 website:
   title: "Shih-Feng Huang, MD"
   description: "Colorectal surgical intelligence: planning, proficiency, and outcomes"

@@ -38,4 +38,4 @@ Research lives at the intersection of minimally invasive colorectal surgery, mac
   [*International Journal of Colorectal Disease* · 2026 · [doi:10.1007/s00384-025-05078-3](https://doi.org/10.1007/s00384-025-05078-3)]{.pub-meta}
 :::
 
-16 peer-reviewed articles since 2021 — first author on 13. See [Research](research.qmd) for the full framework, or [Publications](publications.qmd) for the complete list.
+{{< pubcount total >}} peer-reviewed articles since 2021 — first author on {{< pubcount first >}}. See [Research](research.qmd) for the full framework, or [Publications](publications.qmd) for the complete list.

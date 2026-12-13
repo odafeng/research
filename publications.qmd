@@ -3,7 +3,7 @@ title: "Publications"
 description: "Peer-reviewed publications. Names in bold indicate authorship."
 ---
 
-16 peer-reviewed articles since 2021. First author on 13, corresponding author on 4. Full record at [ORCID 0000-0002-8037-4074](https://orcid.org/0000-0002-8037-4074).
+{{< pubcount total >}} peer-reviewed articles since 2021. First author on {{< pubcount first >}}, corresponding author on {{< pubcount corresponding >}}. Full record at [ORCID 0000-0002-8037-4074](https://orcid.org/0000-0002-8037-4074).
 
 ## Robotic colorectal surgery (2024–present)
 
