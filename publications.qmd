@@ -3,7 +3,7 @@ title: "Publications"
 description: "Peer-reviewed publications. Names in bold indicate authorship."
 ---
 
-16 peer-reviewed articles since 2021. First author on 13, corresponding author on 3. Full record at [ORCID 0000-0002-8037-4074](https://orcid.org/0000-0002-8037-4074).
+16 peer-reviewed articles since 2021. First author on 13, corresponding author on 4. Full record at [ORCID 0000-0002-8037-4074](https://orcid.org/0000-0002-8037-4074).
 
 ## Robotic colorectal surgery (2024–present)
 
@@ -37,7 +37,7 @@ Core program on colorectal surgical intelligence: preoperative planning, intraop
 
 Real-world comparative effectiveness and survival analysis in colorectal cancer.
 
-1. **Huang SF**, Hsu CW, Chen YH, Wu CC, Kao YK. <small>[First author]</small>  
+1. **Huang SF**, Hsu CW, Chen YH, Wu CC, Kao YK. <small>[First & co-corresponding author]</small>  
    Ruling Out Early Distant Recurrence in Stage III Colon Cancer: A Simple 4-Variable Machine Learning Model with External Validation. *Diseases of the Colon & Rectum*. 2026. doi: [10.1097/DCR.0000000000004456](https://doi.org/10.1097/DCR.0000000000004456)
 
 2. **Huang SF**, Hsu CW, Wu CC, Chen YH. <small>[First author]</small>
